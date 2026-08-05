@@ -1,0 +1,9 @@
+{
+  "/api/metadata/route": "app/api/metadata/route.js",
+  "/api/convert/route": "app/api/convert/route.js",
+  "/page": "app/page.js",
+  "/faq/page": "app/faq/page.js",
+  "/blog/page": "app/blog/page.js",
+  "/privacy/page": "app/privacy/page.js",
+  "/terms/page": "app/terms/page.js"
+}
